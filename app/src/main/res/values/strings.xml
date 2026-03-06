@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SuperUltraRace</string>
+    <string name="todo">TODO</string>
+    <string name="start">Button</string>
+    <string name="starts">Старт</string>
+    <string name="go1">Ехать</string>
+    <string name="go2">Ехать</string>
+    <string name="finish">TODO</string>
+</resources>
